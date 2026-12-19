@@ -1,0 +1,16 @@
+# Build output
+build/
+*.apk
+*.apks
+*.idsig
+
+# Signing material never belongs in the repository
+*.jks
+*.keystore
+keystore.properties
+*.keystore.properties
+keys/
+
+# Local and generated files
+.DS_Store
+*.log

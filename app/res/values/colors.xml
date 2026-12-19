@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2 identity: true black, borderless cards, muted green, amber for gaps. -->
+    <color name="bg">#000000</color>
+    <color name="card">#121212</color>
+    <color name="card2">#1A1A1A</color>
+    <color name="stroke">#1F1F1F</color>
+    <color name="accent">#4C9E7C</color>
+    <color name="accent_dim">#16241E</color>
+    <color name="text">#F2F2F2</color>
+    <color name="muted">#8A8A8A</color>
+    <color name="danger">#E05C5C</color>
+    <color name="warn">#C79A3E</color>
+    <color name="warn_dim">#1E1708</color>
+    <color name="chip_off">#141414</color>
+    <color name="icon_bg">#12161A</color>
+</resources>

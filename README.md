@@ -7,7 +7,7 @@ The name is Greek for the return home.
 | | |
 |---|---|
 | Package | `com.eid.nostos` |
-| Version | 2.9 (versionCode 20) |
+| Version | 3.2 (versionCode 23) |
 | Android | 11 and newer |
 | Root | Required (KernelSU or Magisk) |
 | Backup folder | `/sdcard/Nostos` |
@@ -45,6 +45,8 @@ The name is Greek for the return home.
 - The screen says what was captured and what is missing on your ROM, instead of failing silently.
 - Before writing, the app stops the affected provider or turns Wi-Fi and Bluetooth off, then restores owner, mode and SELinux context, then turns the radios back on.
 - A full safety snapshot is taken before any system data restore.
+- **Encrypted by default.** System data is packed in the app's private cache, sealed with AES-256-GCM using a key derived from your password (PBKDF2-HMAC-SHA256, 120,000 rounds, fresh salt and IV per backup), and only the sealed `.nst` file reaches `/sdcard/Nostos/_system`. The password is never stored: only a salt and a 16-character verifier. Losing the password means the copies cannot be opened again, by you or by the app.
+- App backups stay plain folders on purpose, so you can read and copy them yourself.
 
 **Interface**
 
@@ -53,25 +55,25 @@ The name is Greek for the return home.
 
 ## Download
 
-Release **v2.9**, page: <https://github.com/eid25/nostos/releases/tag/v2.9>
+Release **v3.2**, page: <https://github.com/eid25/nostos/releases/tag/v3.2>
 
-- [`nostos-2.9.apk`](https://github.com/eid25/nostos/releases/download/v2.9/nostos-2.9.apk), the app (721,282 bytes)
-- [`nostos_autobackup-v1.0.zip`](https://github.com/eid25/nostos/releases/download/v2.9/nostos_autobackup-v1.0.zip), the KernelSU module for a daily backup that runs outside the app (4,739 bytes)
+- [`nostos-3.2.apk`](https://github.com/eid25/nostos/releases/download/v3.2/nostos-3.2.apk), the app (733,570 bytes)
+- [`nostos_autobackup-v1.0.zip`](https://github.com/eid25/nostos/releases/download/v3.2/nostos_autobackup-v1.0.zip), the KernelSU module for a daily backup that runs outside the app (4,739 bytes)
 
 ```
-d1be473ec91bc3fb5166768f20bac05b820998fbeddaee9f94b19f645af91c0b  nostos-2.9.apk
+3ebf399a584b3f1e4d098c25e02c8e78da89bb05700fe8a44996fca8aeca471d  nostos-3.2.apk
 0d6eef1eb214b4d7108b83100f569128555c3038b62039b818c21d8979c00484  nostos_autobackup-v1.0.zip
 ```
 
 Check them after downloading:
 
 ```sh
-sha256sum nostos-2.9.apk nostos_autobackup-v1.0.zip
+sha256sum nostos-3.2.apk nostos_autobackup-v1.0.zip
 ```
 
 ## Install the app
 
-1. Download `nostos-2.9.apk` from the release page.
+1. Download `nostos-3.2.apk` from the release page.
 2. Allow installing unknown apps for whatever app you download it with (browser or file manager).
 3. Install and open it. The app asks for root the first time it needs it, and your root manager shows the prompt.
 4. Allow notifications, and exclude the app from battery optimisation, so scheduled backups and the tile work in the background.
@@ -111,6 +113,21 @@ su -c 'sh /data/adb/modules/nostos_autobackup/backup.sh'
 ```
 
 A backup folder marked `PINNED`, `PREUPDATE` or `PRERESTORE` is never deleted by the rotation.
+
+## Build from source
+
+The app is plain Java with no Gradle and no dependencies. It builds with `aapt2`, `javac`, `d8` and `apksigner` from the Android SDK.
+
+```sh
+export ANDROID_SDK=/path/to/android-sdk      # needs build-tools 34 and platform 34
+export KS_FILE=/path/to/release.jks          # your signing key
+export KS_PASS='the store password'
+bash build.sh                                # writes build/nostos.apk
+```
+
+`build.sh` refuses to run without `KS_PASS`, and never creates a key on its own. Signing keys and passwords are not in this repository and must never be committed.
+
+`tc/` holds host-side tests that run the generated shell scripts against a fake device tree, plus the encryption round-trip test. They run with plain `javac` and `java`, no device needed.
 
 ## Where backups go
 

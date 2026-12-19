@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_sheet"
+    android:layoutDirection="locale"
+    android:paddingTop="6dp"
+    android:paddingBottom="14dp">
+
+    <TextView
+        android:id="@+id/sheetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="12dp"
+        android:textColor="@color/muted"
+        android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/sheetBackup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="19dp"
+            android:paddingBottom="19dp"
+            android:text="@string/backup_now"
+            android:textColor="@color/text"
+            android:textSize="17sp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:background="@color/stroke" />
+        <TextView
+            android:id="@+id/sheetRestore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="19dp"
+            android:paddingBottom="19dp"
+            android:text="@string/sheet_restore_last"
+            android:textColor="@color/text"
+            android:textSize="17sp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:background="@color/stroke" />
+        <TextView
+            android:id="@+id/sheetExcept"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="19dp"
+            android:paddingBottom="19dp"
+            android:text="@string/sheet_exclude"
+            android:textColor="@color/text"
+            android:textSize="17sp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:background="@color/stroke" />
+        <TextView
+            android:id="@+id/sheetSelect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="19dp"
+            android:paddingBottom="19dp"
+            android:text="@string/sheet_select"
+            android:textColor="@color/text"
+            android:textSize="17sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/stroke" />
+
+        <TextView
+            android:id="@+id/sheetDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="19dp"
+            android:paddingBottom="19dp"
+            android:text="@string/sheet_detail"
+            android:textColor="@color/muted"
+            android:textSize="17sp" />
+    </LinearLayout>
