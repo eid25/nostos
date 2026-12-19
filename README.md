@@ -53,10 +53,10 @@ The name is Greek for the return home.
 
 ## Download
 
-Release **v2.9**:
+Release **v2.9**, page: <https://github.com/eid25/nostos/releases/tag/v2.9>
 
-- `nostos-2.9.apk`, the app (721,282 bytes)
-- `nostos_autobackup-v1.0.zip`, the KernelSU module for a daily backup that runs outside the app (4,739 bytes)
+- [`nostos-2.9.apk`](https://github.com/eid25/nostos/releases/download/v2.9/nostos-2.9.apk), the app (721,282 bytes)
+- [`nostos_autobackup-v1.0.zip`](https://github.com/eid25/nostos/releases/download/v2.9/nostos_autobackup-v1.0.zip), the KernelSU module for a daily backup that runs outside the app (4,739 bytes)
 
 ```
 d1be473ec91bc3fb5166768f20bac05b820998fbeddaee9f94b19f645af91c0b  nostos-2.9.apk
@@ -199,10 +199,10 @@ The app's own source is not published in this repository. What is published here
 
 ## التحميل
 
-الإصدار **v2.9**:
+الإصدار **v2.9**، صفحة الإصدار: <https://github.com/eid25/nostos/releases/tag/v2.9>
 
-- `nostos-2.9.apk`، التطبيق (721,282 بايت)
-- `nostos_autobackup-v1.0.zip`، موديول KernelSU لنسخة يومية بتشتغل برّه التطبيق (4,739 بايت)
+- [`nostos-2.9.apk`](https://github.com/eid25/nostos/releases/download/v2.9/nostos-2.9.apk)، التطبيق (721,282 بايت)
+- [`nostos_autobackup-v1.0.zip`](https://github.com/eid25/nostos/releases/download/v2.9/nostos_autobackup-v1.0.zip)، موديول KernelSU لنسخة يومية بتشتغل برّه التطبيق (4,739 بايت)
 
 ```
 d1be473ec91bc3fb5166768f20bac05b820998fbeddaee9f94b19f645af91c0b  nostos-2.9.apk
