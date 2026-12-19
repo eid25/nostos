@@ -1,0 +1,6 @@
+id=nostos_autobackup
+name=Nostos auto backup
+version=1.0
+versionCode=1
+author=Eid
+description=Runs the Nostos backup once a day from outside the app, so battery savers cannot kill it. Config: /data/adb/nostos/nostos.conf
