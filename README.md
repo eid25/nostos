@@ -304,3 +304,5 @@ su -c 'sh /data/adb/modules/nostos_autobackup/backup.sh'
 - `module/`، سورس موديول KernelSU (`module.prop`، `customize.sh`، `service.sh`، `backup.sh`)
 
 سورس التطبيق نفسه مش منشور في الريبو ده. اللي منشور هنا هو الـAPK المبني، والموديول وسكربتاته.
+
+هذا المشروع مرخّص تحت GPL-3.0، انظر LICENSE
